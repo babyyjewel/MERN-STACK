@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f7fb; color: #17253b; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 860px; margin: 0 auto; padding: 52px 22px; }
+header { margin-bottom: 28px; }
+h1 { font-size: clamp(32px, 5vw, 46px); margin: 0; letter-spacing: -1.6px; }
+h2 { font-size: 19px; margin: 0 0 16px; } h3 { font-size: 16px; margin: 0; }
+p { margin: 6px 0; color: #59677a; }
+.eyebrow { font-size: 12px; font-weight: 700; color: #2459ae; letter-spacing: 2px; }
+.panel, .jobs li, .empty { background: white; border: 1px solid #dfe5ee; border-radius: 14px; padding: 22px; }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
+input, select, button { font: inherit; border-radius: 8px; padding: 10px 12px; }
+input, select { width: 100%; border: 1px solid #bac6d7; background: #fff; color: inherit; }
+button { border: 1px solid transparent; background: #2558a8; color: #fff; cursor: pointer; font-weight: 600; font-size: 14px; }
+button:disabled { opacity: .5; cursor: default; }
+button.secondary { color: #2459ae; background: #edf3fc; } button.danger { color: #a32435; background: #fff0f2; }
+.actions { display: flex; gap: 8px; align-items: end; flex-wrap: wrap; }
+.section-head { display: flex; justify-content: space-between; align-items: baseline; margin-top: 30px; }
+.section-head span, .status { font-size: 13px; color: #53647a; }
+.jobs { list-style: none; padding: 0; display: grid; gap: 10px; }
+.jobs li { display: grid; grid-template-columns: 1fr auto auto; gap: 18px; align-items: center; }
+.status { background: #eef2f8; padding: 5px 10px; border-radius: 20px; }
+.error { color: #a32435; padding-top: 12px; }
+@media (max-width: 600px) { main { padding-top: 28px; } form, .jobs li { grid-template-columns: 1fr; } .status { justify-self: start; } }
